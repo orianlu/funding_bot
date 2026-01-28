@@ -34,3 +34,7 @@ wheels/
 # OS
 .DS_Store
 Thumbs.db
+
+# Google API credentials
+credentials.json
+token.json
